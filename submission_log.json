@@ -361,43 +361,43 @@
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/link-redirect-checker.html": {
-      "submitted_at": "2026-11-19 11:59:21 UTC",
+      "submitted_at": "2026-12-01 21:48:11 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/json-workbench.html": {
-      "submitted_at": "2026-11-19 11:59:23 UTC",
+      "submitted_at": "2026-12-01 21:48:13 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/curl-converter.html": {
-      "submitted_at": "2026-11-19 11:59:24 UTC",
+      "submitted_at": "2026-12-01 21:48:14 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/svg-optimizer.html": {
-      "submitted_at": "2026-11-19 11:59:25 UTC",
+      "submitted_at": "2026-12-01 21:48:15 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/sql-formatter.html": {
-      "submitted_at": "2026-11-19 11:59:26 UTC",
+      "submitted_at": "2026-12-01 21:48:16 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/regex-tester.html": {
-      "submitted_at": "2026-11-19 11:59:27 UTC",
+      "submitted_at": "2026-12-01 21:48:18 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/cron-generator.html": {
-      "submitted_at": "2026-11-19 11:59:28 UTC",
+      "submitted_at": "2026-12-01 21:48:19 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/git-helper.html": {
-      "submitted_at": "2026-11-19 11:59:29 UTC",
+      "submitted_at": "2026-12-01 21:48:20 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/jwt-inspector.html": {
-      "submitted_at": "2026-11-19 11:59:31 UTC",
+      "submitted_at": "2026-12-01 21:48:21 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/universal-encoder.html": {
-      "submitted_at": "2026-11-19 11:59:32 UTC",
+      "submitted_at": "2026-12-01 21:48:23 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/hash-password-gen.html": {
@@ -2469,6 +2469,23 @@
         "https://antigravitytools.app/tools/core-web-vitals.html",
         "https://antigravitytools.app/tools/sitemap-generator.html",
         "https://antigravitytools.app/tools/privacy-policy-gen.html"
+      ]
+    },
+    {
+      "run_at": "2026-12-01 21:48:10 UTC",
+      "submitted": 10,
+      "errors": 0,
+      "urls": [
+        "https://antigravitytools.app/tools/link-redirect-checker.html",
+        "https://antigravitytools.app/tools/json-workbench.html",
+        "https://antigravitytools.app/tools/curl-converter.html",
+        "https://antigravitytools.app/tools/svg-optimizer.html",
+        "https://antigravitytools.app/tools/sql-formatter.html",
+        "https://antigravitytools.app/tools/regex-tester.html",
+        "https://antigravitytools.app/tools/cron-generator.html",
+        "https://antigravitytools.app/tools/git-helper.html",
+        "https://antigravitytools.app/tools/jwt-inspector.html",
+        "https://antigravitytools.app/tools/universal-encoder.html"
       ]
     }
   ]
