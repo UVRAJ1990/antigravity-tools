@@ -321,43 +321,43 @@
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/ai-audio-transcribe.html": {
-      "submitted_at": "2026-12-13 18:14:02 UTC",
+      "submitted_at": "2026-12-25 10:57:41 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/ai-bg-remover.html": {
-      "submitted_at": "2026-12-13 18:14:03 UTC",
+      "submitted_at": "2026-12-25 10:57:42 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/site-trust-badge.html": {
-      "submitted_at": "2026-12-13 18:14:04 UTC",
+      "submitted_at": "2026-12-25 10:57:43 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/og-card-previewer.html": {
-      "submitted_at": "2026-12-13 18:14:05 UTC",
+      "submitted_at": "2026-12-25 10:57:44 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/meta-tag-generator.html": {
-      "submitted_at": "2026-12-13 18:14:06 UTC",
+      "submitted_at": "2026-12-25 10:57:45 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/favicon-generator.html": {
-      "submitted_at": "2026-12-13 18:14:08 UTC",
+      "submitted_at": "2026-12-25 10:57:46 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/schema-generator.html": {
-      "submitted_at": "2026-12-13 18:14:09 UTC",
+      "submitted_at": "2026-12-25 10:57:47 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/core-web-vitals.html": {
-      "submitted_at": "2026-12-13 18:14:10 UTC",
+      "submitted_at": "2026-12-25 10:57:48 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/sitemap-generator.html": {
-      "submitted_at": "2026-12-13 18:14:11 UTC",
+      "submitted_at": "2026-12-25 10:57:49 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/privacy-policy-gen.html": {
-      "submitted_at": "2026-12-13 18:14:13 UTC",
+      "submitted_at": "2026-12-25 10:57:51 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/link-redirect-checker.html": {
@@ -2860,6 +2860,23 @@
         "https://antigravitytools.app/tools/ai-text-humanizer.html",
         "https://antigravitytools.app/tools/ai-prompt-trimmer.html",
         "https://antigravitytools.app/tools/ai-code-scanner.html"
+      ]
+    },
+    {
+      "run_at": "2026-12-25 10:57:40 UTC",
+      "submitted": 10,
+      "errors": 0,
+      "urls": [
+        "https://antigravitytools.app/tools/ai-audio-transcribe.html",
+        "https://antigravitytools.app/tools/ai-bg-remover.html",
+        "https://antigravitytools.app/tools/site-trust-badge.html",
+        "https://antigravitytools.app/tools/og-card-previewer.html",
+        "https://antigravitytools.app/tools/meta-tag-generator.html",
+        "https://antigravitytools.app/tools/favicon-generator.html",
+        "https://antigravitytools.app/tools/schema-generator.html",
+        "https://antigravitytools.app/tools/core-web-vitals.html",
+        "https://antigravitytools.app/tools/sitemap-generator.html",
+        "https://antigravitytools.app/tools/privacy-policy-gen.html"
       ]
     }
   ]
