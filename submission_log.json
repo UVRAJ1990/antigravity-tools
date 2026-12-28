@@ -441,43 +441,43 @@
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/pdf-merger-splitter.html": {
-      "submitted_at": "2026-12-16 14:44:14 UTC",
+      "submitted_at": "2026-12-28 12:08:32 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/audio-trimmer.html": {
-      "submitted_at": "2026-12-16 14:44:15 UTC",
+      "submitted_at": "2026-12-28 12:08:33 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/video-gif-converter.html": {
-      "submitted_at": "2026-12-16 14:44:16 UTC",
+      "submitted_at": "2026-12-28 12:08:34 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/glassmorphism-studio.html": {
-      "submitted_at": "2026-12-16 14:44:17 UTC",
+      "submitted_at": "2026-12-28 12:08:35 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/flexbox-builder.html": {
-      "submitted_at": "2026-12-16 14:44:18 UTC",
+      "submitted_at": "2026-12-28 12:08:36 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/contrast-checker.html": {
-      "submitted_at": "2026-12-16 14:44:20 UTC",
+      "submitted_at": "2026-12-28 12:08:38 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/brand-palette-extractor.html": {
-      "submitted_at": "2026-12-16 14:44:21 UTC",
+      "submitted_at": "2026-12-28 12:08:39 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/css-animator.html": {
-      "submitted_at": "2026-12-16 14:44:22 UTC",
+      "submitted_at": "2026-12-28 12:08:40 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/tailwind-converter.html": {
-      "submitted_at": "2026-12-16 14:44:23 UTC",
+      "submitted_at": "2026-12-28 12:08:41 UTC",
       "last_status": "ok"
     },
     "https://antigravitytools.app/tools/social-banner-resizer.html": {
-      "submitted_at": "2026-12-16 14:44:24 UTC",
+      "submitted_at": "2026-12-28 12:08:42 UTC",
       "last_status": "ok"
     }
   },
@@ -2911,6 +2911,23 @@
         "https://antigravitytools.app/tools/diff-checker.html",
         "https://antigravitytools.app/tools/text-converter.html",
         "https://antigravitytools.app/tools/image-compressor.html"
+      ]
+    },
+    {
+      "run_at": "2026-12-28 12:08:31 UTC",
+      "submitted": 10,
+      "errors": 0,
+      "urls": [
+        "https://antigravitytools.app/tools/pdf-merger-splitter.html",
+        "https://antigravitytools.app/tools/audio-trimmer.html",
+        "https://antigravitytools.app/tools/video-gif-converter.html",
+        "https://antigravitytools.app/tools/glassmorphism-studio.html",
+        "https://antigravitytools.app/tools/flexbox-builder.html",
+        "https://antigravitytools.app/tools/contrast-checker.html",
+        "https://antigravitytools.app/tools/brand-palette-extractor.html",
+        "https://antigravitytools.app/tools/css-animator.html",
+        "https://antigravitytools.app/tools/tailwind-converter.html",
+        "https://antigravitytools.app/tools/social-banner-resizer.html"
       ]
     }
   ]
